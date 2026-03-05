@@ -12,7 +12,7 @@ export default defineConfig({
   shims: true, // 添加必要的 shims
   external: [
     '@promptx/core',
-    '@promptx/mcp-server',
+    '@iflow-mcp/deepractice-mcp-server',
     '@promptx/logger'
   ]
 })

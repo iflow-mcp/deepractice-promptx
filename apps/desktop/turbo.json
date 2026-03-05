@@ -3,7 +3,7 @@
   "extends": ["//"],
   "tasks": {
     "build": {
-      "dependsOn": ["@promptx/core#build", "@promptx/mcp-server#build", "@promptx/resource#build"],
+      "dependsOn": ["@promptx/core#build", "@iflow-mcp/deepractice-mcp-server#build", "@promptx/resource#build"],
       "outputs": ["out/**"],
       "inputs": [
         "src/**/*.ts",
@@ -17,7 +17,7 @@
       "cache": true
     },
     "dev": {
-      "dependsOn": ["@promptx/core#build", "@promptx/mcp-server#build", "@promptx/resource#build"],
+      "dependsOn": ["@promptx/core#build", "@iflow-mcp/deepractice-mcp-server#build", "@promptx/resource#build"],
       "cache": false,
       "persistent": true
     },
